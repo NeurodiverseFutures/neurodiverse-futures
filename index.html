@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neurodiverse Futures – Autism Awareness</title>
+  <style>
+    body { margin:0; font-family:Arial,sans-serif; background:#fff0f6; }
+    header { background: linear-gradient(90deg, #9ad0ff, #ffb6d5); color:#333; padding:24px; text-align:center; }
+    nav { background:#9ad0ff; padding:10px; text-align:center; }
+    nav button { background:#ffb6d5; border:none; margin:5px; padding:10px 14px; border-radius:10px; font-weight:bold; cursor:pointer; }
+    section { display:none; padding:20px; margin:15px; background:white; border-radius:14px; box-shadow:0 4px 10px rgba(0,0,0,0.08); }
+    section.active { display:block; }
+    h2,h3 { color:#ff6fae; }
+    .team-card { background:#f0f8ff; border-radius:12px; padding:15px; margin-bottom:12px; }
+    footer { text-align:center; padding:15px; color:#555; }
+    .insta { font-weight:bold; color:#ff6fae; }
+    img { max-width:100%; border-radius:12px; margin-top:10px; }
+    .image-grid { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; margin-top:20px; }
+    .survey-section, .insta-section { background:white; padding:20px; border-radius:14px; box-shadow:0 4px 10px rgba(0,0,0,0.08); margin-top:30px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Neurodiverse Futures</h1>
+  <p>Autism Awareness • Inclusion • Understanding</p>
+</header>
+<nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('team')">Team</button>
+  <button onclick="showPage('gallery')">Gallery</button>
+  <button onclick="showPage('contact')">Contact</button>
+</nav>
+
+<!-- HOME PAGE -->
+<section id="home" class="active">
+  <h2>About Autism</h2>
+  <p>Autism is a neurodevelopmental condition that affects how people communicate, interact, and experience the world. Every autistic person is unique and has different strengths and challenges.</p>
+  <h2>Our Mission</h2>
+  <p>Our goal is to spread awareness, reduce stigma, and promote kindness and inclusion for autistic individuals. We believe differences should be respected and celebrated.</p>
+</section>
+
+<!-- TEAM PAGE -->
+<section id="team">
+  <h2>Team Members</h2>
+  <div class="team-card">
+    <h3>Sameeha Salman — Team Leader</h3>
+    <p>Ensures smooth collaboration and clear communication. Manages social media, interviews, videos, and posts. Her leadership keeps the project organized and dynamic.</p>
+  </div>
+  <div class="team-card">
+    <h3>Zainab Khalid — Data & Statistics</h3>
+    <p>Designs surveys and interprets results, connecting them to global patterns.</p>
+  </div>
+  <div class="team-card">
+    <h3>Saman Amjad — Design & Content</h3>
+    <p>Creates posters, presentations, and pamphlets. Makes information clear and visually engaging.</p>
+  </div>
+  <div class="team-card">
+    <h3>Muheera Mirza — Presentations & Perspectives</h3>
+    <p>Introduces the project, manages seminars, and ensures confident communication.</p>
+  </div>
+</section>
+
+<!-- GALLERY PAGE -->
+<section id="gallery">
+  <h2>Autism Awareness & Research</h2>
+  <h3>Our Project Impact</h3>
+  <p>Through awareness sessions, classroom presentations, surveys, and creative materials, our team educated students and promoted empathy and inclusion.</p>
+
+  <!-- SURVEY SECTION -->
+  <div class="survey-section">
+    <h2 style="text-align:center;">Survey Insights</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      We conducted surveys at school, home, and on social media, collecting 74 responses.  
+      91.7% had heard about autism, but many only knew it as a mental disorder and were unaware of its effects.
+    </p>
+    <div class="image-grid">
+      <img src="assets/images/survey1.jpg" alt="Survey Graph 1">
+      <img src="assets/images/survey2.jpg" alt="Survey Graph 2">
+      <img src="assets/images/survey3.jpg" alt="Survey Graph 3">
+    </div>
+  </div>
+
+  <!-- INSTAGRAM POSTS -->
+  <div class="insta-section">
+    <h2 style="text-align:center;">Instagram Awareness Posts</h2>
+    <div class="image-grid">
+      <img src="assets/images/post1.png" alt="Post 1">
+      <img src="assets/images/post2.png" alt="Post 2">
+      <img src="assets/images/post3.png" alt="Post 3">
+      <img src="assets/images/post4.png" alt="Post 4">
+      <img src="assets/images/post5.png" alt="Post 5">
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT PAGE -->
+<section id="contact">
+  <h2>Contact & Social Media</h2>
+  <p>Follow us on Instagram:</p>
+  <p class="insta">@neurodiverse_futures</p>
+  <p>GP Team Project — Student Initiative</p>
+</section>
+
+<footer>
+  <p>© 2026 Neurodiverse Futures | GP Team Project</p>
+</footer>
+
+<script>
+  function showPage(id) {
+    const pages = document.querySelectorAll('section');
+    pages.forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+</script>
+</body>
+</html>
